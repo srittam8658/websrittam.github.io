@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Security</title>
+<style>
+    /* Background Gradient Animation */
+    body {
+        background: linear-gradient(270deg, #9b42d2, #145bde, #42d2a0);
+        background-size: 600% 600%;
+        animation: bgMove 12s ease infinite;
+        color: #ffffff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        line-height: 1.6;
+    }
+
+    @keyframes bgMove {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    /* Heading Animation */
+    h1, h2 {
+        text-align: center;
+        animation: fadeIn 1.5s ease-in-out;
+        background: linear-gradient(to right, #fff, #ffeb3b, #fff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: textShine 3s infinite linear;
+    }
+
+    @keyframes textShine {
+        from { background-position: 0%; }
+        to { background-position: 200%; }
+    }
+
+    /* Content Box */
+    .content-box {
+        background-color: rgba(20, 91, 222, 0.85);
+        padding: 20px;
+        margin: 20px auto;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(16, 245, 58, 0.5);
+        max-width: 900px;
+        animation: slideUp 1s ease-in-out;
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    /* Hover Effect */
+    .content-box:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 8px 25px rgba(255, 255, 255, 0.3);
+    }
+
+    /* List Item Animation */
+    ul li {
+        opacity: 0;
+        animation: fadeList 1s ease forwards;
+    }
+
+    ul li:nth-child(1) { animation-delay: 0.3s; }
+    ul li:nth-child(2) { animation-delay: 0.6s; }
+    ul li:nth-child(3) { animation-delay: 0.9s; }
+    ul li:nth-child(4) { animation-delay: 1.2s; }
+    ul li:nth-child(5) { animation-delay: 1.5s; }
+
+    @keyframes fadeList {
+        from { opacity: 0; transform: translateX(-20px); }
+        to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* Existing Animations */
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+
+    @keyframes slideUp {
+        from { transform: translateY(30px); opacity: 0; }
+        to { transform: translateY(0); opacity: 1; }
+    }
+</style>
+</head>
+<body>
+    <h1>Web Security</h1>
+
+    <div class="content-box">
+        <h2>What Is Web Security?</h2>
+        <p>Web security is a broad category of security solutions that protect your users, devices, and wider network against internet-based cyberattacks — malware, phishing, and more — that can lead to breaches and data loss. It reduces the security risk to your organization when your users accidentally access malicious files and websites through some combination of firewall inspection, intrusion prevention system (IPS) scanning, sandboxing, and more.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>Why Is Web Security Important?</h2>
+        <p>With the rise of cyber threats, organizations and individuals face risks such as data breaches, identity theft, and financial losses. A strong web security framework protects sensitive information, builds customer trust, and ensures compliance with legal requirements.</p>
+    </div>
+
+    <div class="content-box">
+        <h2>Common Threats</h2>
+        <p>Some common web security threats include:</p>
+        <ul>
+            <li>Phishing attacks</li>
+            <li>Malware infections</li>
+            <li>SQL injection</li>
+            <li>Cross-site scripting (XSS)</li>
+            <li>Man-in-the-middle (MITM) attacks</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Best Practices</h2>
+        <p>To ensure strong web security, follow these best practices:</p>
+        <ul>
+            <li>Use HTTPS for secure communication</li>
+            <li>Implement firewalls and intrusion detection systems</li>
+            <li>Regularly update software and patches</li>
+            <li>Use strong, unique passwords</li>
+            <li>Educate users about phishing and social engineering</li>
+        </ul>
+    </div>
+
+    <div class="content-box">
+        <h2>Conclusion</h2>
+        <p>Web security is an ongoing process that requires constant monitoring and updating. By staying informed and proactive, individuals and organizations can significantly reduce their risk of cyberattacks.</p>
+    </div>
+</body>
+</html>
